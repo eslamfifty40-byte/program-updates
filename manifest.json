@@ -161,17 +161,17 @@
   "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
  },
  "com.livo.app": {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.livo.app.apk",
-  "sha256": "67460dd9c23ec3360a4d2c06ab0ee8e56d2f3e416ae5f9a2106be902cd879581",
-  "notes": "ليفو v1.2: الانتقال إلى مشروع Levo المخصص (levo-59ab8) — الأدمن والعميل على قاعدة بيانات واحدة."
+  "sha256": "b41c35d86d8e820fdecb8734f0bc915871d53957627f4e6a3e97a340db2bfc09",
+  "notes": "ليفو v1.3: إصلاح وصول الشحن من الإدارة إلى المحفظة، وقبول الأرقام العربية والإنجليزية في الأكواد والمبالغ، وإصلاح لصق الأكواد دون أن تتمسح."
  },
  "com.livo.admin": {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.livo.admin.apk",
-  "sha256": "e912260f05e367a491de269d41890da3fac21d03c96208b8b6f8a4fc5ae65248",
-  "notes": "ليفو أدمن v1.2: الانتقال إلى مشروع Levo المخصص (levo-59ab8) — مرتبط ببيانات العميل."
+  "sha256": "3dc6ba2ab5aad37e06c710405ea6089e4e029e06ee7ed3e1480a42f9b10e5c82",
+  "notes": "ليفو أدمن v1.3: الشحن لا ينجح إلا بعد تأكيد الحفظ الفعلي في قاعدة البيانات، وقبول الأرقام العربية في كمية الشحن وكل المبالغ، وإصلاح اللصق في خانات المعرّفات والأكواد."
  }
 }

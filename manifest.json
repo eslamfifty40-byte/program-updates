@@ -1,11 +1,163 @@
 {
- "apps": {
-  "com.eslamahmed.kashier": {
-   "versionCode": 2,
-   "versionName": "1.1",
-   "apk": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.kashier.apk",
-   "sha256": "9da1641a6cbdbd6047c3c38dc8a89a3252495e5bcb179ca564af7a07175603d9",
-   "notes": "تحديث أمان وصيانة: حماية أقوى للاشتراك وإصلاحات عامة."
-  }
+ "com.eslamahmed.myknyky": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.myknyky.apk",
+  "sha256": "4c65e6b5ec1de4058d4300e6b9146bb02ff901ddd8445f5a1de89f90ee772b45",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.robotgame": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.robotgame.apk",
+  "sha256": "8dc2977e6fbd98c2a0326c7fcbabc472a8df21d644ae127c62896ec2bc28e89b",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.gameya": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.gameya.apk",
+  "sha256": "3b2d32ce62fdb092619bace40c8586195e5003466220732a559252eec33eec88",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.scamradar": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.scamradar.apk",
+  "sha256": "ae0dea318f49229bb67aaafac3692a00165af51d65354f8a94d62942d5b8d547",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.salesvideos": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.salesvideos.apk",
+  "sha256": "c3214dac16f588415a6f3d8aa894046f214e1ea64e87364408afcac990cf6d32",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.grandpatv": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.grandpatv.apk",
+  "sha256": "99aec9d92475f559b57d9d160a3cbaf7ea92c4c0b6d4fd47ebdaf73bfa0e56dc",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.bedtimestories": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.bedtimestories.apk",
+  "sha256": "c2cdda7e8d65ebece97fc52d4dc792b49a3b3cd9e6dae3bf077e5f4c39acb4ed",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.omaraty": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.omaraty.apk",
+  "sha256": "744e59524cb33fd8a3b47dc8b6283c357f1b28720f3e67e5d18b9a23384e3b88",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.agreements": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.agreements.apk",
+  "sha256": "4c6c072f4134160803d441f478362de5cfd41768d21437aa99128379cf375c0a",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.futureself": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.futureself.apk",
+  "sha256": "611f8fed9fdf3adfb87216cad1ae3ad84d3b89718b33aa033ced7f8b782da789",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.queuespot": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.queuespot.apk",
+  "sha256": "57ec24deb779c5657dbaf8f82279c5372fe23919838876af04087a266d12b2c2",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.dreamfilm": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.dreamfilm.apk",
+  "sha256": "445faf8e5e66ada963c40c690ef0c745495fe1489dbc78321238ee051ee111bc",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.lifeos": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.lifeos.apk",
+  "sha256": "75bf4385f165751ca88372af88a615946b77ac6e9e3e891598b04dab7a25f5bf",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.kashier": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.kashier.apk",
+  "sha256": "9da1641a6cbdbd6047c3c38dc8a89a3252495e5bcb179ca564af7a07175603d9",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.photofun": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.photofun.apk",
+  "sha256": "04ba576b993aca95da22e0fb3adc207226299832cdd665eb8262912ca0ece23f",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.khlsh": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.khlsh.apk",
+  "sha256": "ad1aa0237c36d6cc66d1e7b7d6e1e5f797fcb954bf27fd119e721195490b0684",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.robotonline": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.robotonline.apk",
+  "sha256": "cd5a038f9f6b148028d95b4a93aaf9b8072d3b17c340e1989dc8e4596c98abbf",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.slrmarket": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.slrmarket.apk",
+  "sha256": "f929af3723be0f4b17efd133d9017fa77f581132cbb565d0f24ce946bb24e5f4",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.grpbuy": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.grpbuy.apk",
+  "sha256": "244412d991a4fed4ec769487a82f7e156615105ad9e94b2a79a0bbbf57a9a139",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.courts": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.courts.apk",
+  "sha256": "902acb1790ffaeced548f027f9e2dc35cf53769cc36460b6dd5e3182825b3215",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.wardrobe": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.wardrobe.apk",
+  "sha256": "5445f01e0f212bc4f92fbdf75a538fb60e1fb699adc46c07d1724c7a8f0c7511",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.memexchange": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.memexchange.apk",
+  "sha256": "e0bff3327274e161ca7a9ba388ef10c1a033ddd414c92925b5f5616a152017a0",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
+ },
+ "com.eslamahmed.eyetasks": {
+  "versionCode": 2,
+  "versionName": "1.1",
+  "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.eyetasks.apk",
+  "sha256": "e034c26c18dbcc8bad7a46e79485652596aabfccf62fe03ef9ecf3a7cad74804",
+  "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
  }
 }

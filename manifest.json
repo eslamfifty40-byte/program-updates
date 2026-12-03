@@ -1,0 +1,11 @@
+{
+ "apps": {
+  "com.eslamahmed.kashier": {
+   "versionCode": 2,
+   "versionName": "1.1",
+   "apk": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.eslamahmed.kashier.apk",
+   "sha256": "9da1641a6cbdbd6047c3c38dc8a89a3252495e5bcb179ca564af7a07175603d9",
+   "notes": "تحديث أمان وصيانة: حماية أقوى للاشتراك وإصلاحات عامة."
+  }
+ }
+}

@@ -161,17 +161,17 @@
   "notes": "تحديث أمني: تحصين التفعيل والتخزين + نظام تحديثات داخل التطبيق. أكوادك الحالية شغالة زي ما هي."
  },
  "com.livo.app": {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.livo.app.apk",
-  "sha256": "bc861f8813e00277da67de7d1f75b1e9567179547ca30ef734e4b0ad2c79d9a9",
-  "notes": "ليفو v1.1: توحيد الأدمن والعميل + تحديثات داخل التطبيق + توقيع موحّد."
+  "sha256": "67460dd9c23ec3360a4d2c06ab0ee8e56d2f3e416ae5f9a2106be902cd879581",
+  "notes": "ليفو v1.2: الانتقال إلى مشروع Levo المخصص (levo-59ab8) — الأدمن والعميل على قاعدة بيانات واحدة."
  },
  "com.livo.admin": {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "url": "https://raw.githubusercontent.com/eslamfifty40-byte/program-updates/main/apks/com.livo.admin.apk",
-  "sha256": "679da08fa4f57fe9298919bb83e1840ad1bbbabd72c658d0fbaa81a806f7deea",
-  "notes": "ليفو أدمن v1.1: مرتبط ببيانات العميل + تحديثات داخل التطبيق."
+  "sha256": "e912260f05e367a491de269d41890da3fac21d03c96208b8b6f8a4fc5ae65248",
+  "notes": "ليفو أدمن v1.2: الانتقال إلى مشروع Levo المخصص (levo-59ab8) — مرتبط ببيانات العميل."
  }
 }
